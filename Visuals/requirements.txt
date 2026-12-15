@@ -1,0 +1,15 @@
+# مرحلة الصور: إزالة خلفية + توليد سلايدات + كارت نهاية
+#
+#   pip install -r Visuals/requirements.txt
+#
+# pillow          : مكتبة الصور (MIT-CMU)      - https://github.com/python-pillow/Pillow
+# rembg           : إزالة الخلفية (MIT)        - https://github.com/danielgatis/rembg
+# onnxruntime     : تشغيل موديل إزالة الخلفية (MIT)
+#
+# اختياري: لو Raqm مش متسطّب على جهازك، العربي في الصور ممكن يطلع مقطّع.
+#          ساعتها ثبّت الاتنين دول كحل بديل:
+#   pip install arabic-reshaper python-bidi
+
+pillow>=10.0.0
+rembg>=2.0.50
+onnxruntime>=1.16.0

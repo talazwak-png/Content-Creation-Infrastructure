@@ -1,0 +1,16 @@
+# مرحلة السكريبت محتاجة حاجة واحدة بس: موديل لغوي محلي.
+# السكربت نفسه بيستخدم مكتبات بايثون القياسية فقط، فمفيش pip install مطلوب.
+#
+# نزّل Ollama (مجاني ومفتوح المصدر) من:
+#   https://github.com/ollama/ollama
+# وبعدها:
+#   ollama pull qwen2.5:7b
+#
+# موديلات مقترحة بالعربي (كلها مفتوحة):
+#   qwen2.5:7b        خفيف وشغال عربي كويس        (Apache-2.0)
+#   llama3.1:8b       توازن كويس                  (Llama 3.1 Community License)
+#   gemma2:9b         كويس في الكتابة              (Gemma Terms)
+#   mistral-nemo:12b  عربي معقول                  (Apache-2.0)
+#
+# ملاحظة رخصة مهمة: موديلات Llama و Gemma ليها شروط استخدام خاصة،
+# مش زي Apache-2.0. لو محتاج رخصة تجارية مرنة جدًا: Qwen2.5 و Mistral و Mistral-Nemo كلها Apache-2.0.

@@ -1,0 +1,25 @@
+# مخرجات التشغيل (مش محتاج ترفعها على GitHub)
+output/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.ass
+
+# موديلات الذكاء الاصطناعي (كبيرة جدًا، بتنزّل لوحدها وقت التشغيل)
+models/
+*.onnx
+*.bin
+*.safetensors
+*.pt
+
+# ملفات بايثون المؤقتة
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# استثناءات: الأمثلة الصغيرة تفضل في الريبو
+!examples/sample_video.mp4
+!examples/voice_example.wav
