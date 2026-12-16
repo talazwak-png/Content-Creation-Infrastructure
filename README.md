@@ -32,15 +32,15 @@
 ## إزاي المراحل بتتوصل ببعض (خط الإنتاج)
 
 ```
-  [1] Scripts              [2] Audio                [3] Visuals           [4] Video_Automation
-  فكرة + بحث                نص -> صوت                صور / سلايدات          مونتاج + كابشن
-  مسودة سكريبت   ──────>   تنضيف الصوت    ──────>   إزالة خلفية   ──────>  كارت نهاية
-        │                        │                       │                      │
-        │                        └── تفريغ (Whisper) ───┴── ملف SRT ──────────>│
-        └──────────────── narration.txt ───────────────────────────────────────┘
-                                                                              │
-                                                                        فيديو MP4
-                                                                       1080x1920
+  [1] Scripts            [2] Audio              [3] Visuals         [4] Video_Automation
+  topic + research       text -> voice          images / slides      edit + captions
+  draft script  ------>  clean audio  ------->  remove background -> end card
+        |                     |                       |                     |
+        |                     +-- Whisper (SRT) -----+--- .srt ----------->|
+        +------- narration.txt -------------------------------------------+
+                                                                            |
+                                                                      video.mp4
+                                                                      1080x1920
 ```
 
 بالمختصر: **ملف موضوع** بيدخل على مرحلة السكريبت، بيطلع **نص**، النص بيتحول
